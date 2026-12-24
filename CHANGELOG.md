@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.24.6](https://github.com/benjamn/recast/compare/v0.24.5...v0.24.6) (2026-12-24)
+
+
+### Bug Fixes
+
+* **comments:** keep comments inside empty parentheses ([#1510](https://github.com/benjamn/recast/issues/1510)) ([b5d81f4](https://github.com/benjamn/recast/commit/b5d81f4a97b7abad0d7894b3a7a3060f7396ef3e))
+* **printer:** don't parenthesize await where a unary expression is allowed ([#1503](https://github.com/benjamn/recast/issues/1503)) ([ec393f1](https://github.com/benjamn/recast/commit/ec393f1fe9c57f7294d83e6e6689d541aeb1ba98))
+* **printer:** keep import attributes stored in `attributes` ([#1505](https://github.com/benjamn/recast/issues/1505)) ([bc07d52](https://github.com/benjamn/recast/commit/bc07d5204882a05ef1b5b7bf69be7745a40409dd))
+* **printer:** keep the ! of definite variable declarations ([#1511](https://github.com/benjamn/recast/issues/1511)) ([1e61c94](https://github.com/benjamn/recast/commit/1e61c94599e6a9e0928a5a7f63522cc4475591f5))
+* **printer:** keep the as clause of mapped types ([#1504](https://github.com/benjamn/recast/issues/1504)) ([3375d4e](https://github.com/benjamn/recast/commit/3375d4e019b4c8111ff7672ef7bf507d7e3d9f53))
+* **printer:** parenthesize arrow function parameters that need it ([#1508](https://github.com/benjamn/recast/issues/1508)) ([98100d0](https://github.com/benjamn/recast/commit/98100d0597e92998554068e7be16e4b635c91edf))
+* **printer:** print all modifiers of class members ([#1509](https://github.com/benjamn/recast/issues/1509)) ([cd3feb8](https://github.com/benjamn/recast/commit/cd3feb8883c7000162b7e70ad251105e07ca8b08))
+
 ## [0.24.5](https://github.com/benjamn/recast/compare/v0.24.4...v0.24.5) (2026-12-23)
 
 
