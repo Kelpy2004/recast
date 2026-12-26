@@ -521,8 +521,8 @@ function lacksArrowParens(path: FastPathInstance) {
   return !!nextToken && nextToken.value === "=>";
 }
 
-// Whether the parent continues this expression with a property, arguments, a
-// template literal or `!`.
+// Whether the parent continues this expression with a property, arguments, type
+// arguments, a template literal or `!`.
 function isFollowedByAccess(path: FastPathInstance) {
   const node = path.getValue();
   const parent = path.getParentNode();
@@ -537,6 +537,7 @@ function isFollowedByAccess(path: FastPathInstance) {
     case "TaggedTemplateExpression":
       return parent.tag === node;
     case "TSNonNullExpression":
+    case "TSInstantiationExpression":
       return true;
     default:
       return false;

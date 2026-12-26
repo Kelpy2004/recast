@@ -583,4 +583,15 @@ describe("new expressions without arguments", function () {
       });
     },
   );
+
+  it("adds the arguments before type arguments", function () {
+    const parser = require("../parsers/typescript");
+    const ast = recast.parse("new A;", { parser });
+    const statement = ast.program.body[0];
+    statement.expression = b.tsInstantiationExpression(
+      statement.expression,
+      b.tsTypeParameterInstantiation([b.tsStringKeyword()]),
+    );
+    assert.strictEqual(recast.print(ast).code, "new A()<string>;");
+  });
 });
